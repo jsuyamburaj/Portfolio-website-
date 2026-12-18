@@ -1,0 +1,26 @@
+# Environment & local config files
+.env
+.env.local
+.env.*.local
+!.env.example
+config.js
+!config.example.js
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# Node / build artifacts (if added later)
+node_modules/
+dist/

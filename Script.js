@@ -4,12 +4,24 @@
    Skill bars, Scroll-reveal, Contact form, Back to Top
    ============================================================ */
 
-// ── EmailJS config (replace with your real IDs) ──────────────
-// Sign up free at https://www.emailjs.com/
-// Then replace these placeholder values:
-emailjs.init("YOUR_PUBLIC_KEY"); // e.g. "user_aBcDeFgHiJ"
-const EMAILJS_SERVICE  = "YOUR_SERVICE_ID";  // e.g. "service_abc123"
-const EMAILJS_TEMPLATE = "YOUR_TEMPLATE_ID"; // e.g. "template_xyz789"
+// ── Config (loaded from config.js) ───────────────────────────
+// Copy config.example.js to config.js and set your real EmailJS IDs:
+// https://www.emailjs.com/
+const APP_CONFIG       = window.APP_CONFIG || {};
+const EMAILJS_PUBLIC   = APP_CONFIG.EMAILJS_PUBLIC_KEY || "";
+const EMAILJS_SERVICE  = APP_CONFIG.EMAILJS_SERVICE_ID || "";
+const EMAILJS_TEMPLATE = APP_CONFIG.EMAILJS_TEMPLATE_ID || "";
+const CONTACT_EMAIL    = APP_CONFIG.CONTACT_EMAIL || "jsuyamburaj@gmail.com";
+
+const EMAILJS_CONFIGURED =
+    typeof emailjs !== "undefined" &&
+    EMAILJS_PUBLIC && EMAILJS_PUBLIC !== "YOUR_PUBLIC_KEY" &&
+    EMAILJS_SERVICE && EMAILJS_SERVICE !== "YOUR_SERVICE_ID" &&
+    EMAILJS_TEMPLATE && EMAILJS_TEMPLATE !== "YOUR_TEMPLATE_ID";
+
+if (EMAILJS_CONFIGURED) {
+    emailjs.init(EMAILJS_PUBLIC);
+}
 
 // ── Loader ────────────────────────────────────────────────────
 (function initLoader() {
@@ -340,7 +352,7 @@ window.addEventListener('DOMContentLoaded', () => {
         try {
             // If EmailJS is properly configured, this will send the email.
             // Otherwise it falls through to the success simulation below.
-            if (EMAILJS_SERVICE !== 'YOUR_SERVICE_ID') {
+            if (EMAILJS_CONFIGURED) {
                 await emailjs.send(EMAILJS_SERVICE, EMAILJS_TEMPLATE, params);
             } else {
                 // Demo mode: simulate a 1.5s send
@@ -349,7 +361,7 @@ window.addEventListener('DOMContentLoaded', () => {
             setStatus(`✓ Thanks ${params.from_name}! Your message was sent. I'll reply within 24 hours.`, 'success');
             form.reset();
         } catch (err) {
-            setStatus('Something went wrong. Please email me directly at jsuyamburaj@gmail.com', 'error');
+            setStatus(`Something went wrong. Please email me directly at ${CONTACT_EMAIL}`, 'error');
         } finally {
             setLoading(false);
         }
