@@ -3,30 +3,32 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>J Suyamburaj | Full Stack Developer</title>
+    <title>Suyamburaj J | Full Stack Developer</title>
     <meta
       name="description"
-      content="J Suyamburaj — Full Stack Developer & CSE student at VV College of Engineering. Building responsive, user-centered web experiences with HTML, CSS, JavaScript and more."
+      content="Suyamburaj J — Full Stack Developer & CSE student at VV College of Engineering. Building responsive, user-centered web experiences with HTML, CSS, JavaScript and more."
     />
     <meta
       name="keywords"
-      content="J Suyamburaj, Full Stack Developer, Web Developer, HTML CSS JavaScript, Portfolio, Tamil Nadu"
+      content="Suyamburaj J, Full Stack Developer, Web Developer, HTML CSS JavaScript, Portfolio, Tamil Nadu"
     />
     <meta name="author" content="Suyamburaj J" />
     <meta
       property="og:title"
-      content="J Suyamburaj | Full Stack Developer Portfolio"
+      content="Suyamburaj J | Full Stack Developer Portfolio"
     />
     <meta
       property="og:description"
-      content="CS student & full stack developer building beautiful, responsive websites. Check out my projects!"
+      content="CSE student & full stack developer building beautiful, responsive websites. Check out my projects!"
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jsuyamburaj.github.io" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="J Suyamburaj | Full Stack Developer" />
+    <meta name="twitter:title" content="Suyamburaj J | Full Stack Developer" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap"
       rel="stylesheet"
@@ -35,22 +37,13 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- LOADER -->
-    <div class="loader" id="loader">
-      <div class="loader-inner">
-        <div class="loader-logo">JS<span>.</span></div>
-        <div class="loader-bar">
-          <div class="loader-fill" id="loaderFill"></div>
-        </div>
-        <p class="loader-text">Loading portfolio…</p>
-      </div>
-    </div>
-
-    <div class="noise"></div>
     <div class="cursor" id="cursor"></div>
     <div class="cursor-follower" id="cursorFollower"></div>
     <button class="back-top" id="backTop" aria-label="Back to top">
@@ -67,6 +60,8 @@
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#achievements">Achievements</a></li>
             <li><a href="#certifications">Certs</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -97,6 +92,8 @@
         <li><a href="#about" class="mobile-link">About</a></li>
         <li><a href="#skills" class="mobile-link">Skills</a></li>
         <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#experience" class="mobile-link">Experience</a></li>
+        <li><a href="#achievements" class="mobile-link">Achievements</a></li>
         <li>
           <a href="#certifications" class="mobile-link">Certifications</a>
         </li>
@@ -124,9 +121,9 @@
             <span class="reveal-line">Experiences</span>
           </h1>
           <p class="hero-sub">
-            Hi, I'm <strong>J Suyamburaj</strong> — a Frontend Developer &amp;
-            CS student at VV College of Engineering, building beautiful,
-            responsive, user-centered web interfaces.
+            Hi, I'm <strong>Suyamburaj J</strong> — a Full Stack Developer &amp;
+            CSE student at VV College of Engineering, building beautiful,
+            responsive, user-centered web applications.
           </p>
           <div class="hero-actions">
             <a href="#projects" class="btn btn-primary"
@@ -165,9 +162,9 @@
             <pre
               class="hero-code"
             ><span class="c-keyword">const</span> developer = {
-  <span class="c-key">name</span>: <span class="c-str">"J Suyamburaj"</span>,
-  <span class="c-key">role</span>: <span class="c-str">"Frontend Dev"</span>,
-  <span class="c-key">education</span>: <span class="c-str">"B.E. CS, 2027"</span>,
+  <span class="c-key">name</span>: <span class="c-str">"Suyamburaj J"</span>,
+  <span class="c-key">role</span>: <span class="c-str">"Full Stack Dev"</span>,
+  <span class="c-key">education</span>: <span class="c-str">"B.E. CSE, 2027"</span>,
   <span class="c-key">skills</span>: [<span class="c-str">"HTML"</span>, <span class="c-str">"CSS"</span>,
     <span class="c-str">"JavaScript"</span>, <span class="c-str">"Python"</span>],
   <span class="c-key">goal</span>: <span class="c-str">"Land a great internship"</span>,
@@ -210,7 +207,7 @@
                 <small>Replace with &lt;img src="photo.jpg"&gt;</small>
               </div>
               <div class="about-badge">
-                <i class="fas fa-code"></i><span>Frontend Dev</span>
+                <i class="fas fa-code"></i><span>Full Stack Dev</span>
               </div>
             </div>
             <div class="about-info-card">
@@ -220,7 +217,7 @@
               </div>
               <div class="info-row">
                 <i class="fas fa-graduation-cap"></i
-                ><span>B.E. CS — VV College of Engineering</span>
+                ><span>B.E. CSE — VV College of Engineering</span>
               </div>
               <div class="info-row">
                 <i class="fas fa-calendar-alt"></i><span>Graduating 2027</span>
@@ -230,24 +227,24 @@
               </div>
               <div class="info-row">
                 <i class="fas fa-briefcase"></i
-                ><span>Seeking Internship / Freelance</span>
+                ><span>Seeking Internship / Job</span>
               </div>
             </div>
           </div>
           <div class="about-text">
-            <h3>Frontend Developer &amp; UI Enthusiast</h3>
+            <h3>Full Stack Developer &amp; Software Developer Enthusiast</h3>
             <p>
-              I'm J Suyamburaj, a passionate CS student who loves turning ideas
+              I'm Suyamburaj J, a passionate CS student who loves turning ideas
               into polished, user-friendly web experiences. I believe the best
               products combine clean code with thoughtful design.
             </p>
             <p>
-              My goal is to land a frontend internship where I can contribute to
+              My goal is to land a full stack internship or Job where I can contribute to
               real products, learn from experienced engineers, and grow as a
               developer.
             </p>
             <p>
-              Outside coding, I enjoy exploring new UI trends, building side
+              Outside coding, I enjoy exploring new trends, building side
               projects, and continuously improving my skills.
             </p>
             <div class="about-highlights">
@@ -256,7 +253,7 @@
                 <div>
                   <strong>Fast Learner</strong>
                   <p>
-                    Picked up Django, MySQL and PHP through self-study and
+                    Picked up Django And  MySQL through self-study and
                     project work
                   </p>
                 </div>
@@ -316,10 +313,10 @@
               <div class="skill-bar-item">
                 <div class="skill-bar-header">
                   <span>CSS3 / Responsive Design</span
-                  ><span class="skill-level advanced">Advanced</span>
+                  ><span class="skill-level advanced">Intermediate</span>
                 </div>
                 <div class="bar-track">
-                  <div class="bar-fill" data-width="85"></div>
+                  <div class="bar-fill" data-width="70"></div>
                 </div>
               </div>
               <div class="skill-bar-item">
@@ -367,7 +364,16 @@
               </div>
               <div class="skill-bar-item">
                 <div class="skill-bar-header">
-                  <span>PHP</span
+                  <span>Java</span
+                  ><span class="skill-level beginner">Beginner</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill" data-width="40"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-header">
+                  <span>Java Spring Boot</span
                   ><span class="skill-level beginner">Beginner</span>
                 </div>
                 <div class="bar-track">
@@ -392,15 +398,11 @@
             <div class="skill-chips">
               <span class="chip"><i class="fab fa-git-alt"></i> Git</span>
               <span class="chip"><i class="fab fa-github"></i> GitHub</span>
-              <span class="chip"><i class="fab fa-java"></i> Java</span>
               <span class="chip"><i class="fas fa-terminal"></i> VS Code</span>
               <span class="chip"
                 ><i class="fas fa-mobile-alt"></i> Responsive Design</span
               >
               <span class="chip"><i class="fas fa-search"></i> Basic SEO</span>
-              <span class="chip"
-                ><i class="fab fa-figma"></i> Figma (Basic)</span
-              >
               <span class="chip"
                 ><i class="fas fa-universal-access"></i> Accessibility</span
               >
@@ -423,223 +425,404 @@
           <h2 class="section-title">My Projects</h2>
         </div>
         <div class="projects-grid">
-          <!-- Project 01 - Featured -->
-          <div class="project-card featured">
+          <!-- Project 01 (Deployed: includes Live Demo button) -->
+          <article class="project-card">
             <div class="project-img">
-              <img
-                src="spms.png"
-                alt="Smart Personnal Management System"
-                loading="lazy"
-              />
-              <div class="project-overlay">
-                <a href="#" class="overlay-btn"
-                  ><i class="fas fa-external-link-alt"></i> Live Demo</a
-                >
-                <a
-                  href="https://github.com/"
-                  target="_blank"
-                  class="overlay-btn ghost"
-                  ><i class="fab fa-github"></i> GitHub</a
-                >
+              <div class="project-placeholder">
+                <i class="fas fa-image"></i>
+                <p>Project Screenshot Placeholder</p>
+                <small>Replace with &lt;img src="project_image/spms.png" alt="..." loading="lazy" decoding="async"&gt;</small>
               </div>
-              <div class="project-num-badge">01</div>
+              <span class="project-num-badge">01</span>
+              <span class="project-status-badge deployed">Deployed</span>
             </div>
             <div class="project-body">
               <h3>Smart Personal Management System</h3>
-              <p class="project-why">
-                <i class="fas fa-lightbulb"></i>
-                <em
-                  >Built to practice full-stack development with a real-world
-                  application.</em
-                >
+              <p class="project-desc">
+                Sample full-stack web app for organizing daily tasks,
+                appointments, and notes in one responsive workspace.
               </p>
-              <p>
-                A comprehensive web app for users to manage their daily tasks,
-                appointments, and notes with a clean interface and secure
-                authentication.
-              </p>
-              <div class="project-learned">
-                <i class="fas fa-graduation-cap"></i
-                ><span
-                  >Learned: Fast API , responsivelayouts</span
-                >
+              <div class="project-details">
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
+                  <ul class="project-features">
+                    <li>Task, note, and appointment CRUD management</li>
+                    <li>Secure user authentication and personal dashboard</li>
+                    <li>Mobile-friendly layout across desktop and phone</li>
+                  </ul>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
+                  <p class="project-contribution">
+                    Designed the responsive UI, built REST endpoints with FastAPI, and integrated MongoDB persistence.
+                  </p>
+                </div>
               </div>
               <div class="project-tags">
-                <span>HTML/CSS</span><span>JavaScript</span
-                ><span>Python Fast API</span><span>MongoDB</span>
+                <span>HTML/CSS</span><span>JavaScript</span><span>FastAPI</span><span>MongoDB</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                  <i class="fab fa-github"></i> GitHub Repo
+                </a>
+                <!-- Live Demo button (shown only when deployed) -->
+                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="project-btn primary">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <!-- Project 02 -->
-          <div class="project-card">
+          <!-- Project 02 (Not deployed yet: GitHub button only) -->
+          <article class="project-card">
             <div class="project-img">
-              <img
-                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80"
-                alt="Smart College Bus Tracking System"
-                loading="lazy"
-              />
-              <div class="project-overlay">
-                <a href="#" class="overlay-btn"
-                  ><i class="fas fa-external-link-alt"></i> Live Demo</a
-                >
-                <a
-                  href="https://github.com/"
-                  target="_blank"
-                  class="overlay-btn ghost"
-                  ><i class="fab fa-github"></i> GitHub</a
-                >
+              <div class="project-placeholder">
+                <i class="fas fa-image"></i>
+                <p>Project Screenshot Placeholder</p>
+                <small>Replace with &lt;img src="project_image/bus-tracker.png" alt="..." loading="lazy" decoding="async"&gt;</small>
               </div>
-              <div class="project-num-badge">02</div>
+              <span class="project-num-badge">02</span>
             </div>
             <div class="project-body">
               <h3>Smart College Bus Tracking System</h3>
-              <p class="project-why">
-                <i class="fas fa-lightbulb"></i>
-                <em>Real-time tracking of college buses for students and staff.</em>
+              <p class="project-desc">
+                Sample web platform helping students and staff check college bus
+                routes, schedules, and delay updates.
               </p>
-              <p>
-                A web platform for students and staff to view real-time bus locations, schedules, and delays.
-              </p>
-              <div class="project-learned">
-                <i class="fas fa-graduation-cap"></i
-                ><span
-                  >Learned: Form validation, responsive design, Live Bus Tracking</span
-                >
+              <div class="project-details">
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
+                  <ul class="project-features">
+                    <li>Bus route map and live stop status display</li>
+                    <li>Schedule search with delay notifications</li>
+                    <li>Separate views for students and transport staff</li>
+                  </ul>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
+                  <p class="project-contribution">
+                    Developed responsive frontend pages, form validation, and Django backend routes with MySQL.
+                  </p>
+                </div>
               </div>
               <div class="project-tags">
-                <span>HTML/CSS</span><span>JavaScript</span
-                ><span>Python Django</span><span>MySQL</span>
+                <span>HTML/CSS</span><span>JavaScript</span><span>Python Django</span><span>MySQL</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                  <i class="fab fa-github"></i> GitHub Repo
+                </a>
+                <!-- Add Live Demo button here once deployed -->
               </div>
             </div>
-          </div>
+          </article>
 
-          <!-- Project 03 -->
-          <div class="project-card">
+          <!-- Project 03 (Deployed: includes Live Demo button) -->
+          <article class="project-card">
             <div class="project-img">
-              <img
-                src="clothing_img.png"
-                alt="E-Commerce Clothing Store"
-                loading="lazy"
-              />
-              <div class="project-overlay">
-                <a href="#" class="overlay-btn"
-                  ><i class="fas fa-external-link-alt"></i> Live Demo</a
-                >
-                <a
-                  href="https://github.com/"
-                  target="_blank"
-                  class="overlay-btn ghost"
-                  ><i class="fab fa-github"></i> GitHub</a
-                >
+              <div class="project-placeholder">
+                <i class="fas fa-image"></i>
+                <p>Project Screenshot Placeholder</p>
+                <small>Replace with &lt;img src="project_image/clothing_img.png" alt="..." loading="lazy" decoding="async"&gt;</small>
               </div>
-              <div class="project-num-badge">03</div>
+              <span class="project-num-badge">03</span>
+              <span class="project-status-badge deployed">Deployed</span>
             </div>
             <div class="project-body">
               <h3>E-Commerce Clothing Store</h3>
-              <p class="project-why">
-                <i class="fas fa-lightbulb"></i>
-                <em>Created a full-stack e-commerce platform for a local clothing brand.</em>
+              <p class="project-desc">
+                Sample online apparel store featuring product browsing, cart
+                management, user accounts, and admin inventory controls.
               </p>
-              <p>
-                A dynamic online store with product listings, shopping cart, user authentication, and admin dashboard for inventory management.
-              </p>
-              <div class="project-learned">
-                <i class="fas fa-graduation-cap"></i
-                ><span>Learned: Python Django, MySQL</span>
+              <div class="project-details">
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
+                  <ul class="project-features">
+                    <li>Category filtering and detailed product pages</li>
+                    <li>Dynamic shopping cart and order summary flow</li>
+                    <li>Admin dashboard for stock and product updates</li>
+                  </ul>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
+                  <p class="project-contribution">
+                    Built the cart workflow, user login system, and MySQL-backed inventory management in Django.
+                  </p>
+                </div>
               </div>
               <div class="project-tags">
                 <span>HTML/CSS/JS</span><span>Python Django</span><span>MySQL</span>
               </div>
-            </div>
-          </div>
-
-          <!-- Project 04 -->
-          <div class="project-card">
-            <div class="project-img">
-              <img
-                src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=80"
-                alt="Smart Personal Habit Tracker"
-                loading="lazy"
-              />
-              <div class="project-overlay">
-                <a href="#" class="overlay-btn"
-                  ><i class="fas fa-external-link-alt"></i> Live Demo</a
-                >
-                <a
-                  href="https://github.com/"
-                  target="_blank"
-                  class="overlay-btn ghost"
-                  ><i class="fab fa-github"></i> GitHub</a
-                >
+              <div class="project-actions">
+                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                  <i class="fab fa-github"></i> GitHub Repo
+                </a>
+                <!-- Live Demo button (shown only when deployed) -->
+                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="project-btn primary">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
               </div>
-              <div class="project-num-badge">04</div>
+            </div>
+          </article>
+
+          <!-- Project 04 (Not deployed yet: GitHub button only) -->
+          <article class="project-card">
+            <div class="project-img">
+              <div class="project-placeholder">
+                <i class="fas fa-image"></i>
+                <p>Project Screenshot Placeholder</p>
+                <small>Replace with &lt;img src="project_image/habit-tracker.png" alt="..." loading="lazy" decoding="async"&gt;</small>
+              </div>
+              <span class="project-num-badge">04</span>
             </div>
             <div class="project-body">
               <h3>Smart Personal Habit Tracker</h3>
-              <p class="project-why">
-                <i class="fas fa-lightbulb"></i>
-                <em
-                  >Built to help me develop and maintain positive daily habits.</em
-                >
+              <p class="project-desc">
+                Sample productivity app to build daily habits, track streaks,
+                and visualize weekly consistency with simple charts.
               </p>
-              <p>
-                A simple web app to track daily habits, set reminders, and visualize progress with charts. Data is stored locally for privacy.
-              </p>
-              <div class="project-learned">
-                <i class="fas fa-graduation-cap"></i
-                ><span
-                  >Learned: Basic React concepts, Node.js fundamentals, MongoDB basics</span
-                >
+              <div class="project-details">
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
+                  <ul class="project-features">
+                    <li>Daily check-ins, streaks, and reminder support</li>
+                    <li>Weekly and monthly progress visualization</li>
+                    <li>Clean, distraction-free responsive interface</li>
+                  </ul>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
+                  <p class="project-contribution">
+                    Created reusable React components, Node.js API endpoints, and MongoDB data models.
+                  </p>
+                </div>
               </div>
               <div class="project-tags">
-                <span>React</span>
-                <span>node js</span><span>MongoDB</span>
+                <span>React</span><span>Node.js</span><span>MongoDB</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                  <i class="fab fa-github"></i> GitHub Repo
+                </a>
+                <!-- Add Live Demo button here once deployed -->
               </div>
             </div>
-          </div>
+          </article>
 
-          <!-- Project 05 -->
-          <div class="project-card">
+          <!-- Project 05 (Deployed: includes Live Demo button) -->
+          <article class="project-card">
             <div class="project-img">
-              <img
-                src="projects/simportal.png"
-                alt="Sim Portal"
-                loading="lazy"
-              />
-              <div class="project-overlay">
-                <a href="#" class="overlay-btn"
-                  ><i class="fas fa-external-link-alt"></i> Live Demo</a
-                >
-                <a
-                  href="https://github.com/"
-                  target="_blank"
-                  class="overlay-btn ghost"
-                  ><i class="fab fa-github"></i> GitHub</a
-                >
+              <div class="project-placeholder">
+                <i class="fas fa-image"></i>
+                <p>Project Screenshot Placeholder</p>
+                <small>Replace with &lt;img src="project_image/simportal.png" alt="..." loading="lazy" decoding="async"&gt;</small>
               </div>
-              <div class="project-num-badge">05</div>
+              <span class="project-num-badge">05</span>
+              <span class="project-status-badge deployed">Deployed</span>
             </div>
             <div class="project-body">
-              <h3>Sim Portal</h3>
-              <p class="project-why">
-                <i class="fas fa-lightbulb"></i>
-                <em>A Web application for managing SIM card information and usage.</em>
+              <h3>SIM Portal Management App</h3>
+              <p class="project-desc">
+                Sample telecom portal for managing SIM card details, monitoring
+                data usage, and receiving bill payment reminders.
               </p>
-              <p>
-                A web application that allows users to manage their SIM card information, view usage statistics, and receive notifications for bill payments and data limits.
-              </p>
-              <div class="project-learned">
-                <i class="fas fa-graduation-cap"></i
-                ><span
-                  >Learned: Java Spring Boot fundamentals, REST API development, database integration</span
-                >
+              <div class="project-details">
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
+                  <ul class="project-features">
+                    <li>SIM profile and active plan overview</li>
+                    <li>Data usage stats with limit alerts</li>
+                    <li>Bill reminder and history tracking</li>
+                  </ul>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
+                  <p class="project-contribution">
+                    Implemented Java Spring Boot REST APIs, database integration, and the responsive web dashboard.
+                  </p>
+                </div>
               </div>
               <div class="project-tags">
-                <span>HTML</span><span>CSS</span><span>JavaScript</span
-                ><span>Java Spring boot</span>
+                <span>HTML/CSS</span><span>JavaScript</span><span>Java Spring Boot</span><span>MySQL</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                  <i class="fab fa-github"></i> GitHub Repo
+                </a>
+                <!-- Live Demo button (shown only when deployed) -->
+                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="project-btn primary">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
               </div>
             </div>
+          </article>
+
+          <!-- Project 06 (Not deployed yet: GitHub button only) -->
+          <article class="project-card">
+            <div class="project-img">
+              <div class="project-placeholder">
+                <i class="fas fa-image"></i>
+                <p>Project Screenshot Placeholder</p>
+                <small>Replace with &lt;img src="project_image/quiz-platform.png" alt="..." loading="lazy" decoding="async"&gt;</small>
+              </div>
+              <span class="project-num-badge">06</span>
+            </div>
+            <div class="project-body">
+              <h3>Online Notes &amp; Quiz Platform</h3>
+              <p class="project-desc">
+                Sample student learning app combining organized study notes with
+                timed multiple-choice quizzes and instant scoring.
+              </p>
+              <div class="project-details">
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
+                  <ul class="project-features">
+                    <li>Subject-wise notes browsing and search</li>
+                    <li>Timed MCQ quizzes with instant results</li>
+                    <li>Past attempt and score history dashboard</li>
+                  </ul>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
+                  <p class="project-contribution">
+                    Built the quiz UI, countdown timer logic, and Spring Boot backend scoring APIs.
+                  </p>
+                </div>
+              </div>
+              <div class="project-tags">
+                <span>HTML/CSS</span><span>JavaScript</span><span>Java Spring Boot</span><span>MySQL</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                  <i class="fab fa-github"></i> GitHub Repo
+                </a>
+                <!-- Add Live Demo button here once deployed -->
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Work History</span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-year">May 2025 – Jul 2025</div>
+              <div class="timeline-icon">
+                <i class="fas fa-briefcase"></i>
+              </div>
+              <h3>Full Stack Developer Intern</h3>
+              <p class="timeline-org">
+                Sample Tech Solutions, Chennai (Remote)
+              </p>
+              <p class="timeline-desc">
+                Built and maintained responsive web modules using HTML, CSS,
+                JavaScript, and Django. Collaborated with senior developers on
+                REST API integration, debugging, and MySQL query optimization.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-year">Jan 2025 – Apr 2025</div>
+              <div class="timeline-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <h3>Frontend Web Developer — Freelance</h3>
+              <p class="timeline-org">
+                Independent Projects &amp; Local Clients
+              </p>
+              <p class="timeline-desc">
+                Designed and delivered mobile-friendly websites with clean UI
+                layouts, interactive contact forms, and basic SEO improvements
+                tailored to client requirements.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="achievements">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Milestones &amp; Recognition</span>
+          <h2 class="section-title">Achievements</h2>
+        </div>
+        <div class="achievements-grid">
+          <div class="achievement-card">
+            <div class="achievement-top">
+              <div class="achievement-icon">
+                <i class="fas fa-trophy"></i>
+              </div>
+              <span class="achievement-year">2025</span>
+            </div>
+            <h3>1st Place — Web Design Hackathon</h3>
+            <p class="achievement-org">
+              <i class="fas fa-university"></i> Inter-College Tech Symposium
+            </p>
+            <p class="achievement-desc">
+              Won first place among 30+ participating teams by designing and
+              shipping a responsive web prototype within 24 hours.
+            </p>
+          </div>
+          <div class="achievement-card">
+            <div class="achievement-top">
+              <div class="achievement-icon">
+                <i class="fas fa-medal"></i>
+              </div>
+              <span class="achievement-year">2024</span>
+            </div>
+            <h3>Top 10 Finalist — Coding Challenge</h3>
+            <p class="achievement-org">
+              <i class="fas fa-laptop-code"></i> CSE Department Coding Club
+            </p>
+            <p class="achievement-desc">
+              Secured a top 10 finish in an algorithm and problem-solving
+              contest featuring 100+ student participants.
+            </p>
+          </div>
+          <div class="achievement-card">
+            <div class="achievement-top">
+              <div class="achievement-icon">
+                <i class="fas fa-award"></i>
+              </div>
+              <span class="achievement-year">2024</span>
+            </div>
+            <h3>Best Mini Project Award</h3>
+            <p class="achievement-org">
+              <i class="fas fa-graduation-cap"></i> V V College of Engineering
+            </p>
+            <p class="achievement-desc">
+              Recognized for building a practical full-stack web application
+              with clean UI, authentication, and database integration.
+            </p>
+          </div>
+          <div class="achievement-card">
+            <div class="achievement-top">
+              <div class="achievement-icon">
+                <i class="fas fa-star"></i>
+              </div>
+              <span class="achievement-year">Ongoing</span>
+            </div>
+            <h3>100+ Coding Problems Solved</h3>
+            <p class="achievement-org">
+              <i class="fas fa-terminal"></i> LeetCode &amp; HackerRank
+            </p>
+            <p class="achievement-desc">
+              Consistently practicing data structures, algorithms, and SQL
+              challenges to sharpen problem-solving skills.
+            </p>
           </div>
         </div>
       </div>
@@ -777,7 +960,7 @@
               <div class="timeline-icon">
                 <i class="fas fa-laptop-code"></i>
               </div>
-              <h3>Self-Learning — Frontend Development</h3>
+              <h3>Self-Learning — Full Stack Development</h3>
               <p class="timeline-org">
                 freeCodeCamp, Udemy &amp; Personal Projects
               </p>
@@ -924,7 +1107,8 @@
           <a href="#" class="footer-logo">JS<span>.</span></a>
           <div class="footer-links">
             <a href="#home">Home</a><a href="#about">About</a>
-            <a href="#projects">Projects</a><a href="#contact">Contact</a>
+            <a href="#projects">Projects</a><a href="#experience">Experience</a>
+            <a href="#achievements">Achievements</a><a href="#contact">Contact</a>
           </div>
           <div class="footer-social">
             <a href="https://github.com/jsuyamburaj" target="_blank" aria-label="GitHub"
@@ -942,13 +1126,13 @@
           </div>
         </div>
         <div class="footer-bottom">
-          <p>Designed &amp; Built by <strong>J Suyamburaj</strong> with ❤️</p>
+          <p>Designed &amp; Built by <strong>Suyamburaj J</strong> with ❤️</p>
           <p class="footer-copy">&copy; 2025 · All Rights Reserved</p>
         </div>
       </div>
     </footer>
 
-    <script src="config.js"></script>
-    <script src="Script.js"></script>
+    <script defer src="config.js"></script>
+    <script defer src="Script.js"></script>
   </body>
 </html>
