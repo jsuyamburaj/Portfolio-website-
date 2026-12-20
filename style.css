@@ -489,7 +489,18 @@ nav { display: flex; align-items: center; justify-content: space-between; gap: 1
     font-size: 0.82rem; color: var(--primary); font-weight: 500;
     margin-bottom: 10px; display: flex; align-items: center; gap: 6px;
 }
-.achievement-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.6; }
+.achievement-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.6; margin-bottom: 16px; }
+.achievement-footer {
+    margin-top: auto; padding-top: 14px; border-top: 1px solid var(--border);
+    display: flex; align-items: center;
+}
+.achievement-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    padding: 8px 16px; border-radius: 50px; font-size: 0.8rem; font-weight: 600;
+    color: var(--text); border: 1.5px solid var(--border); background: transparent;
+    transition: var(--transition);
+}
+.achievement-btn:hover { border-color: var(--primary); color: var(--primary); transform: translateY(-1px); }
 
 /* ════════════════════════════════════════════
    CERTIFICATIONS

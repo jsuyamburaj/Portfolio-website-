@@ -425,50 +425,55 @@
           <h2 class="section-title">My Projects</h2>
         </div>
         <div class="projects-grid">
-          <!-- Project 01 (Deployed: includes Live Demo button) -->
+          <!-- Project 01 (Not deployed yet: GitHub button only) -->
           <article class="project-card">
             <div class="project-img">
-              <div class="project-placeholder">
-                <i class="fas fa-image"></i>
-                <p>Project Screenshot Placeholder</p>
-                <small>Replace with &lt;img src="project_image/spms.png" alt="..." loading="lazy" decoding="async"&gt;</small>
-              </div>
+              <img
+                src="project_image/spms.png"
+                alt="Software Personnel Management System (SPMS) dashboard screenshot"
+                loading="lazy"
+                decoding="async"
+              />
               <span class="project-num-badge">01</span>
-              <span class="project-status-badge deployed">Deployed</span>
             </div>
             <div class="project-body">
-              <h3>Smart Personal Management System</h3>
+              <h3>Software Personnel Management System (SPMS)</h3>
               <p class="project-desc">
-                Sample full-stack web app for organizing daily tasks,
-                appointments, and notes in one responsive workspace.
+                Full-stack HR, employee, project, and task management platform
+                featuring role-based access control, interactive analytics, and
+                a responsive multi-page dashboard.
               </p>
               <div class="project-details">
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
                   <ul class="project-features">
-                    <li>Task, note, and appointment CRUD management</li>
-                    <li>Secure user authentication and personal dashboard</li>
-                    <li>Mobile-friendly layout across desktop and phone</li>
+                    <li>Role-based auth (Admin, Manager, Developer, HR, Employee) with JWT &amp; bcrypt</li>
+                    <li>Employee CRUD, project progress tracking, and Kanban-style task board</li>
+                    <li>Attendance check-in/out, leave approvals, payroll, documents, and messaging</li>
+                    <li>Notifications, activity audit logs, performance tracking, and PDF-exportable analytics</li>
                   </ul>
                 </div>
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
                   <p class="project-contribution">
-                    Designed the responsive UI, built REST endpoints with FastAPI, and integrated MongoDB persistence.
+                    Built end-to-end as a solo developer: crafted the multi-page Bootstrap 5 UI with Chart.js &amp; html2pdf.js reports, developed 12 FastAPI REST routers with Pydantic validation, and integrated async MongoDB (Motor) with indexed collections and default role seeding.
+                  </p>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-layer-group"></i> Architecture &amp; Highlights</span>
+                  <p class="project-contribution">
+                    Solo Full-Stack &middot; 12 REST API routers &middot; Async MongoDB (Motor) &middot; Role-gated endpoints &amp; login audit logging
                   </p>
                 </div>
               </div>
               <div class="project-tags">
-                <span>HTML/CSS</span><span>JavaScript</span><span>FastAPI</span><span>MongoDB</span>
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap 5</span><span>Chart.js</span><span>html2pdf.js</span><span>Python</span><span>FastAPI</span><span>Pydantic</span><span>MongoDB</span><span>Motor</span><span>JWT &amp; bcrypt</span>
               </div>
               <div class="project-actions">
-                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                <a href="https://github.com/jsuyamburaj/personnel-management-system" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
                   <i class="fab fa-github"></i> GitHub Repo
                 </a>
-                <!-- Live Demo button (shown only when deployed) -->
-                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="project-btn primary">
-                  <i class="fas fa-external-link-alt"></i> Live Demo
-                </a>
+                <!-- Add Live Demo button here once deployed -->
               </div>
             </div>
           </article>
@@ -479,37 +484,45 @@
               <div class="project-placeholder">
                 <i class="fas fa-image"></i>
                 <p>Project Screenshot Placeholder</p>
-                <small>Replace with &lt;img src="project_image/bus-tracker.png" alt="..." loading="lazy" decoding="async"&gt;</small>
+                <small>Replace with &lt;img src="project_image/bus-tracker.png" alt="Smart College Bus Tracking System screenshot" loading="lazy" decoding="async"&gt;</small>
               </div>
               <span class="project-num-badge">02</span>
             </div>
             <div class="project-body">
               <h3>Smart College Bus Tracking System</h3>
               <p class="project-desc">
-                Sample web platform helping students and staff check college bus
-                routes, schedules, and delay updates.
+                Real-time campus transport tracking platform built for a Project
+                Expo, connecting students, parents, drivers, and admins with
+                live GPS maps, WebSocket updates, and automated alerts.
               </p>
               <div class="project-details">
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
                   <ul class="project-features">
-                    <li>Bus route map and live stop status display</li>
-                    <li>Schedule search with delay notifications</li>
-                    <li>Separate views for students and transport staff</li>
+                    <li>Multi-role dashboards &amp; profiles for 4 roles (Admin, Driver, Student, Parent)</li>
+                    <li>Live GPS tracking via WebSockets (Django Channels &amp; Redis) on Leaflet.js maps with routing</li>
+                    <li>Trip start/end controls, geofencing, location history, schedules, and bus maintenance</li>
+                    <li>Driver issue reporting, passenger lists, notification preferences/logs, and Celery tasks</li>
                   </ul>
                 </div>
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
                   <p class="project-contribution">
-                    Developed responsive frontend pages, form validation, and Django backend routes with MySQL.
+                    Built end-to-end as a solo developer: structured 6 Django apps (accounts, buses, tracking, notifications, api, utils), implemented DRF REST APIs and WebSocket consumers with Redis, integrated Leaflet Routing Machine &amp; browser Geolocation, and designed Bootstrap 5 role-based views backed by MySQL.
+                  </p>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-layer-group"></i> Architecture &amp; Highlights</span>
+                  <p class="project-contribution">
+                    Project Expo &middot; 6 Django apps &middot; Channels + Redis WebSockets &middot; Celery async tasks &middot; DRF API &amp; MySQL
                   </p>
                 </div>
               </div>
               <div class="project-tags">
-                <span>HTML/CSS</span><span>JavaScript</span><span>Python Django</span><span>MySQL</span>
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>jQuery</span><span>Bootstrap 5</span><span>Leaflet.js</span><span>Python</span><span>Django 4.2</span><span>DRF</span><span>Channels</span><span>WebSockets</span><span>Celery</span><span>Redis</span><span>MySQL</span>
               </div>
               <div class="project-actions">
-                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                <a href="https://github.com/jsuyamburaj/smart_college_bus_tracking" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
                   <i class="fab fa-github"></i> GitHub Repo
                 </a>
                 <!-- Add Live Demo button here once deployed -->
@@ -517,50 +530,55 @@
             </div>
           </article>
 
-          <!-- Project 03 (Deployed: includes Live Demo button) -->
+          <!-- Project 03 (Not deployed yet: GitHub button only) -->
           <article class="project-card">
             <div class="project-img">
               <div class="project-placeholder">
                 <i class="fas fa-image"></i>
                 <p>Project Screenshot Placeholder</p>
-                <small>Replace with &lt;img src="project_image/clothing_img.png" alt="..." loading="lazy" decoding="async"&gt;</small>
+                <small>Replace with &lt;img src="project_image/namma-kart.png" alt="Namma Kart online grocery ordering system screenshot" loading="lazy" decoding="async"&gt;</small>
               </div>
               <span class="project-num-badge">03</span>
-              <span class="project-status-badge deployed">Deployed</span>
             </div>
             <div class="project-body">
-              <h3>E-Commerce Clothing Store</h3>
+              <h3>Namma Kart — Online Grocery Ordering System</h3>
               <p class="project-desc">
-                Sample online apparel store featuring product browsing, cart
-                management, user accounts, and admin inventory controls.
+                Full-stack hyper-local grocery ordering platform built as a
+                hackathon project with a 3-tier ecosystem for customers, admins,
+                and delivery fleet partners.
               </p>
               <div class="project-details">
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
                   <ul class="project-features">
-                    <li>Category filtering and detailed product pages</li>
-                    <li>Dynamic shopping cart and order summary flow</li>
-                    <li>Admin dashboard for stock and product updates</li>
+                    <li>3-tier role access (Customer, Admin, Delivery Partner) secured with JWT &amp; BCrypt</li>
+                    <li>Catalog browsing, cart, wishlist, grocery lists, promo coupons &amp; delivery slot checkout</li>
+                    <li>Near-expiry deals &amp; expiry management, live order timeline, reviews, notifications &amp; receipts</li>
+                    <li>Admin &amp; shopping analytics (Recharts) plus a mobile-first delivery partner dashboard</li>
                   </ul>
                 </div>
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
+                  <!-- Customize with the specific modules/features you owned -->
                   <p class="project-contribution">
-                    Built the cart workflow, user login system, and MySQL-backed inventory management in Django.
+                    Collaborated as part of the hackathon team to build this 3-tier full-stack platform spanning React 18 customer/admin/delivery workflows, Spring Boot REST APIs, and MySQL persistence.
+                  </p>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-layer-group"></i> Architecture &amp; Highlights</span>
+                  <p class="project-contribution">
+                    Team Hackathon Project &middot; 3-Tier Ecosystem &middot; 17 Spring Boot REST controllers &middot; React 18 + Vite SPA &middot; Docker &amp; MySQL
                   </p>
                 </div>
               </div>
               <div class="project-tags">
-                <span>HTML/CSS/JS</span><span>Python Django</span><span>MySQL</span>
+                <span>React 18</span><span>Vite 5</span><span>React Router</span><span>Axios</span><span>Recharts</span><span>Lucide Icons</span><span>Java 17</span><span>Spring Boot 3.2</span><span>Spring Security</span><span>Spring Data JPA</span><span>JWT &amp; BCrypt</span><span>Lombok</span><span>MySQL 8</span><span>Docker</span>
               </div>
               <div class="project-actions">
-                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                <a href="https://github.com/offxranjith12-tech/Namma_Kart" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
                   <i class="fab fa-github"></i> GitHub Repo
                 </a>
-                <!-- Live Demo button (shown only when deployed) -->
-                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="project-btn primary">
-                  <i class="fas fa-external-link-alt"></i> Live Demo
-                </a>
+                <!-- Add Live Demo button here once deployed -->
               </div>
             </div>
           </article>
@@ -571,37 +589,45 @@
               <div class="project-placeholder">
                 <i class="fas fa-image"></i>
                 <p>Project Screenshot Placeholder</p>
-                <small>Replace with &lt;img src="project_image/habit-tracker.png" alt="..." loading="lazy" decoding="async"&gt;</small>
+                <small>Replace with &lt;img src="project_image/ai-student-support.png" alt="AI Student Support Platform screenshot" loading="lazy" decoding="async"&gt;</small>
               </div>
               <span class="project-num-badge">04</span>
             </div>
             <div class="project-body">
-              <h3>Smart Personal Habit Tracker</h3>
+              <h3>AI Student Support &amp; Learning Platform</h3>
               <p class="project-desc">
-                Sample productivity app to build daily habits, track streaks,
-                and visualize weekly consistency with simple charts.
+                Full-stack AI academic platform built during an IBM Internship,
+                combining LLMs, RAG document search, adaptive quizzes, exam
+                simulation, answer evaluation, and responsible AI auditing.
               </p>
               <div class="project-details">
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
                   <ul class="project-features">
-                    <li>Daily check-ins, streaks, and reminder support</li>
-                    <li>Weekly and monthly progress visualization</li>
-                    <li>Clean, distraction-free responsive interface</li>
+                    <li>RAG pipeline ingesting PDF/DOCX/PPTX/TXT with cited multi-persona AI chat &amp; study search</li>
+                    <li>Adaptive quizzes, timed exam simulator, written answer grading, viva &amp; study material generator</li>
+                    <li>Skill-gap analysis, learning roadmaps, resume assistant &amp; student/faculty doubt portal</li>
+                    <li>3-role portal (Student, Faculty, Admin) with analytics, early-warning signals &amp; AI benchmarking</li>
                   </ul>
                 </div>
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
                   <p class="project-contribution">
-                    Created reusable React components, Node.js API endpoints, and MongoDB data models.
+                    Built end-to-end for the IBM Internship: designed the React 18 + Tailwind CSS SPA with Recharts dashboards, implemented 17 FastAPI routers with SQLAlchemy ORM &amp; JWT RBAC, built the RAG/LLM abstraction layer (Gemini/OpenAI/offline engine), and added pytest tests &amp; Docker Compose setup.
+                  </p>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-layer-group"></i> Architecture &amp; Highlights</span>
+                  <p class="project-contribution">
+                    IBM Internship Project &middot; 17 FastAPI routers &middot; RAG + Vector Search &middot; Pytest suite &middot; Docker Compose &amp; Nginx
                   </p>
                 </div>
               </div>
               <div class="project-tags">
-                <span>React</span><span>Node.js</span><span>MongoDB</span>
+                <span>React 18</span><span>Vite 5</span><span>Tailwind CSS</span><span>Recharts</span><span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>PostgreSQL</span><span>SQLite</span><span>RAG</span><span>Gemini / OpenAI</span><span>PyMuPDF</span><span>JWT &amp; bcrypt</span><span>Docker</span><span>pytest</span>
               </div>
               <div class="project-actions">
-                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                <a href="https://github.com/jsuyamburaj/AI-Student-Support" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
                   <i class="fab fa-github"></i> GitHub Repo
                 </a>
                 <!-- Add Live Demo button here once deployed -->
@@ -609,50 +635,54 @@
             </div>
           </article>
 
-          <!-- Project 05 (Deployed: includes Live Demo button) -->
+          <!-- Project 05 (Not deployed yet: GitHub button only) -->
           <article class="project-card">
             <div class="project-img">
               <div class="project-placeholder">
                 <i class="fas fa-image"></i>
                 <p>Project Screenshot Placeholder</p>
-                <small>Replace with &lt;img src="project_image/simportal.png" alt="..." loading="lazy" decoding="async"&gt;</small>
+                <small>Replace with &lt;img src="project_image/medicore-hms.png" alt="MediCore Hospital Management System screenshot" loading="lazy" decoding="async"&gt;</small>
               </div>
               <span class="project-num-badge">05</span>
-              <span class="project-status-badge deployed">Deployed</span>
             </div>
             <div class="project-body">
-              <h3>SIM Portal Management App</h3>
+              <h3>MediCore — Hospital Management System</h3>
               <p class="project-desc">
-                Sample telecom portal for managing SIM card details, monitoring
-                data usage, and receiving bill payment reminders.
+                Full-stack hospital operations platform managing the complete
+                patient journey from appointment booking and prescriptions to
+                pharmacy, lab tests, admissions, and billing.
               </p>
               <div class="project-details">
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
                   <ul class="project-features">
-                    <li>SIM profile and active plan overview</li>
-                    <li>Data usage stats with limit alerts</li>
-                    <li>Bill reminder and history tracking</li>
+                    <li>4-role RBAC (Admin, Doctor, Billing Staff, Patient) with stateless JWT &amp; BCrypt auth</li>
+                    <li>Appointment booking, doctor approval/prescription workflow, reception check-in &amp; billing</li>
+                    <li>Pharmacy inventory (expiry/low-stock alerts), lab test tracking &amp; inpatient/outpatient admissions</li>
+                    <li>Unified staff directory, notifications, dark/light theme, CSV/PDF reports &amp; INR billing</li>
                   </ul>
                 </div>
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
                   <p class="project-contribution">
-                    Implemented Java Spring Boot REST APIs, database integration, and the responsive web dashboard.
+                    Built end-to-end as a solo developer: created 14 Spring Boot REST controllers with JPA &amp; MySQL, enforced role-based security and doctor-ownership checks, built the static HTML/CSS/JS frontend with live search &amp; photo resizing, and added a Python integration test suite.
+                  </p>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-layer-group"></i> Architecture &amp; Highlights</span>
+                  <p class="project-contribution">
+                    Solo Full-Stack &middot; 14 Spring Boot REST controllers &middot; Zero-build HTML/CSS/JS frontend &middot; MySQL &amp; Python test suite
                   </p>
                 </div>
               </div>
               <div class="project-tags">
-                <span>HTML/CSS</span><span>JavaScript</span><span>Java Spring Boot</span><span>MySQL</span>
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Java 17</span><span>Spring Boot 3.2</span><span>Spring Security</span><span>Spring Data JPA</span><span>JWT &amp; BCrypt</span><span>Lombok</span><span>MySQL</span><span>Maven</span>
               </div>
               <div class="project-actions">
-                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                <a href="https://github.com/jsuyamburaj/Hospital_Management_System" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
                   <i class="fab fa-github"></i> GitHub Repo
                 </a>
-                <!-- Live Demo button (shown only when deployed) -->
-                <a href="https://your-live-demo-link.com" target="_blank" rel="noopener noreferrer" class="project-btn primary">
-                  <i class="fas fa-external-link-alt"></i> Live Demo
-                </a>
+                <!-- Add Live Demo button here once deployed -->
               </div>
             </div>
           </article>
@@ -660,40 +690,49 @@
           <!-- Project 06 (Not deployed yet: GitHub button only) -->
           <article class="project-card">
             <div class="project-img">
-              <div class="project-placeholder">
-                <i class="fas fa-image"></i>
-                <p>Project Screenshot Placeholder</p>
-                <small>Replace with &lt;img src="project_image/quiz-platform.png" alt="..." loading="lazy" decoding="async"&gt;</small>
-              </div>
+              <img
+                src="project_image/simportal.png"
+                alt="SIM Activation Portal glass-themed web interface screenshot"
+                loading="lazy"
+                decoding="async"
+              />
               <span class="project-num-badge">06</span>
             </div>
             <div class="project-body">
-              <h3>Online Notes &amp; Quiz Platform</h3>
+              <h3>SIM Activation Portal</h3>
               <p class="project-desc">
-                Sample student learning app combining organized study notes with
-                timed multiple-choice quizzes and instant scoring.
+                Full-stack telecom SIM activation web application featuring a
+                glass-themed multi-step onboarding wizard, activation status
+                lookup, and an admin portal for users and offers.
               </p>
               <div class="project-details">
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-list-check"></i> Key Features</span>
                   <ul class="project-features">
-                    <li>Subject-wise notes browsing and search</li>
-                    <li>Timed MCQ quizzes with instant results</li>
-                    <li>Past attempt and score history dashboard</li>
+                    <li>Guided onboarding flow: SIM validation, customer details, address update, ID proof upload &amp; offer selection</li>
+                    <li>Real-time SIM activation status checker and activation confirmation workflow</li>
+                    <li>Admin dashboard with stats, user CRUD management, and promotional offer management</li>
+                    <li>Layered Spring Boot backend with DTOs, service layer, file upload config &amp; global exception handling</li>
                   </ul>
                 </div>
                 <div class="project-detail-block">
                   <span class="detail-label"><i class="fas fa-user-cog"></i> My Contribution</span>
                   <p class="project-contribution">
-                    Built the quiz UI, countdown timer logic, and Spring Boot backend scoring APIs.
+                    Built end-to-end as a solo developer: created the glass-themed HTML/CSS/JS frontend (user wizard &amp; admin panels), developed 4 Spring Boot 4 REST controllers with 17 endpoints, and modeled 6 JPA entities backed by MySQL with Maven Wrapper.
+                  </p>
+                </div>
+                <div class="project-detail-block">
+                  <span class="detail-label"><i class="fas fa-layer-group"></i> Architecture &amp; Highlights</span>
+                  <p class="project-contribution">
+                    Solo Full-Stack &middot; Java 21 + Spring Boot 4 &middot; 4 REST controllers (17 endpoints) &middot; 6 JPA entities &amp; MySQL
                   </p>
                 </div>
               </div>
               <div class="project-tags">
-                <span>HTML/CSS</span><span>JavaScript</span><span>Java Spring Boot</span><span>MySQL</span>
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Java 21</span><span>Spring Boot 4</span><span>Spring Data JPA</span><span>REST API</span><span>Lombok</span><span>MySQL</span><span>Maven</span>
               </div>
               <div class="project-actions">
-                <a href="https://github.com/jsuyamburaj" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
+                <a href="https://github.com/jsuyamburaj/sim_portal" target="_blank" rel="noopener noreferrer" class="project-btn ghost">
                   <i class="fab fa-github"></i> GitHub Repo
                 </a>
                 <!-- Add Live Demo button here once deployed -->
@@ -715,36 +754,41 @@
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-card">
-              <div class="timeline-year">May 2025 – Jul 2025</div>
+              <div class="timeline-year">June 2026 – July 2026</div>
               <div class="timeline-icon">
                 <i class="fas fa-briefcase"></i>
               </div>
-              <h3>Full Stack Developer Intern</h3>
+              <h3>Java Full Stack Development Intern</h3>
               <p class="timeline-org">
-                Sample Tech Solutions, Chennai (Remote)
+                TVK Technologies &middot; Technical Internship (On-site / In-Office)
               </p>
               <p class="timeline-desc">
-                Built and maintained responsive web modules using HTML, CSS,
-                JavaScript, and Django. Collaborated with senior developers on
-                REST API integration, debugging, and MySQL query optimization.
+                Completed an in-office technical internship in Java Full Stack
+                Development at TVK Technologies. Worked on developing a Hospital
+                Management System using Java Full Stack technologies, gaining
+                practical experience in frontend and backend development,
+                application feature implementation, project documentation, and
+                development tasks.
               </p>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-card">
-              <div class="timeline-year">Jan 2025 – Apr 2025</div>
+              <div class="timeline-year">March 2026 – April 2026</div>
               <div class="timeline-icon">
-                <i class="fas fa-code"></i>
+                <i class="fas fa-chart-line"></i>
               </div>
-              <h3>Frontend Web Developer — Freelance</h3>
+              <h3>Virtual Intern — IBM Cognos Analytics</h3>
               <p class="timeline-org">
-                Independent Projects &amp; Local Clients
+                Adroit Technologies Innovative Solutions Pvt. Ltd. &middot; Virtual Internship (Online)
               </p>
               <p class="timeline-desc">
-                Designed and delivered mobile-friendly websites with clean UI
-                layouts, interactive contact forms, and basic SEO improvements
-                tailored to client requirements.
+                Completed an online virtual internship at Adroit Technologies
+                Innovative Solutions Pvt. Ltd. focusing on IBM Cognos Analytics
+                and project-based learning. Worked on a project using Cognos
+                Analytics and gained practical exposure to data analytics, data
+                visualization, and analytical reporting.
               </p>
             </div>
           </div>
@@ -765,64 +809,46 @@
               <div class="achievement-icon">
                 <i class="fas fa-trophy"></i>
               </div>
-              <span class="achievement-year">2025</span>
+              <span class="achievement-year">2026</span>
             </div>
-            <h3>1st Place — Web Design Hackathon</h3>
+            <h3>First Prize — Code Relay</h3>
             <p class="achievement-org">
-              <i class="fas fa-university"></i> Inter-College Tech Symposium
+              <i class="fas fa-university"></i> PSN Engineering College
             </p>
             <p class="achievement-desc">
-              Won first place among 30+ participating teams by designing and
-              shipping a responsive web prototype within 24 hours.
+              Won <strong>First Prize</strong> in Code Relay at
+              <strong>NEURONEX&rsquo;26</strong>, a National Level Technical
+              Symposium organized by PSN Engineering College.
             </p>
+            <div class="achievement-footer">
+              <!-- Replace # with your certificate file path or link once uploaded -->
+              <a href="#" class="achievement-btn" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-certificate"></i> View Certificate
+              </a>
+            </div>
           </div>
           <div class="achievement-card">
             <div class="achievement-top">
               <div class="achievement-icon">
                 <i class="fas fa-medal"></i>
               </div>
-              <span class="achievement-year">2024</span>
+              <span class="achievement-year">2026</span>
             </div>
-            <h3>Top 10 Finalist — Coding Challenge</h3>
+            <h3>Second Prize — LogiBuzz</h3>
             <p class="achievement-org">
-              <i class="fas fa-laptop-code"></i> CSE Department Coding Club
+              <i class="fas fa-university"></i> PSN Engineering College
             </p>
             <p class="achievement-desc">
-              Secured a top 10 finish in an algorithm and problem-solving
-              contest featuring 100+ student participants.
+              Won <strong>Second Prize</strong> in LogiBuzz at
+              <strong>NEURONEX&rsquo;26</strong>, a National Level Technical
+              Symposium organized by PSN Engineering College.
             </p>
-          </div>
-          <div class="achievement-card">
-            <div class="achievement-top">
-              <div class="achievement-icon">
-                <i class="fas fa-award"></i>
-              </div>
-              <span class="achievement-year">2024</span>
+            <div class="achievement-footer">
+              <!-- Replace # with your certificate file path or link once uploaded -->
+              <a href="#" class="achievement-btn" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-certificate"></i> View Certificate
+              </a>
             </div>
-            <h3>Best Mini Project Award</h3>
-            <p class="achievement-org">
-              <i class="fas fa-graduation-cap"></i> V V College of Engineering
-            </p>
-            <p class="achievement-desc">
-              Recognized for building a practical full-stack web application
-              with clean UI, authentication, and database integration.
-            </p>
-          </div>
-          <div class="achievement-card">
-            <div class="achievement-top">
-              <div class="achievement-icon">
-                <i class="fas fa-star"></i>
-              </div>
-              <span class="achievement-year">Ongoing</span>
-            </div>
-            <h3>100+ Coding Problems Solved</h3>
-            <p class="achievement-org">
-              <i class="fas fa-terminal"></i> LeetCode &amp; HackerRank
-            </p>
-            <p class="achievement-desc">
-              Consistently practicing data structures, algorithms, and SQL
-              challenges to sharpen problem-solving skills.
-            </p>
           </div>
         </div>
       </div>
@@ -839,36 +865,36 @@
           <div class="cert-card">
             <div class="cert-icon html-color"><i class="fab fa-html5"></i></div>
             <div class="cert-body">
-              <h3>Responsive Web Design</h3>
+              <h3>HTML, CSS &amp; JavaScript for Beginners</h3>
               <p class="cert-issuer">
-                <i class="fas fa-building"></i> freeCodeCamp
+                <i class="fas fa-building"></i> IBM Skills Network
               </p>
               <p class="cert-desc">
-                300 hours of HTML, CSS, and responsive layout projects.
+                Web Development Fundamentals certification covering HTML, CSS,
+                and JavaScript basics.
               </p>
               <div class="cert-footer">
-                <span class="cert-year">2024</span
-                ><a href="#" class="cert-link"
+                <span class="cert-year">2025</span
+                ><a href="#" class="cert-link" target="_blank" rel="noopener noreferrer"
                   >View <i class="fas fa-external-link-alt"></i
                 ></a>
               </div>
             </div>
           </div>
           <div class="cert-card">
-            <div class="cert-icon py-color"><i class="fab fa-python"></i></div>
+            <div class="cert-icon"><i class="fas fa-layer-group"></i></div>
             <div class="cert-body">
-              <h3>Python for Everybody</h3>
+              <h3>30 Days Full Stack Masterclass</h3>
               <p class="cert-issuer">
-                <i class="fas fa-building"></i> Coursera / University of
-                Michigan
+                <i class="fas fa-building"></i> Navitech R&amp;D Pvt. Ltd.
               </p>
               <p class="cert-desc">
-                Python fundamentals, data structures, web scraping and
-                databases.
+                Full Stack Development Masterclass &middot; 30-day intensive
+                program.
               </p>
               <div class="cert-footer">
-                <span class="cert-year">2024</span
-                ><a href="#" class="cert-link"
+                <span class="cert-year">2026</span
+                ><a href="#" class="cert-link" target="_blank" rel="noopener noreferrer"
                   >View <i class="fas fa-external-link-alt"></i
                 ></a>
               </div>
@@ -876,35 +902,39 @@
           </div>
           <div class="cert-card">
             <div class="cert-icon js-color">
-              <i class="fab fa-js-square"></i>
+              <i class="fas fa-code"></i>
             </div>
             <div class="cert-body">
-              <h3>JavaScript Algorithms &amp; Data Structures</h3>
+              <h3>IBM Frontend Technologies Hackathon</h3>
               <p class="cert-issuer">
-                <i class="fas fa-building"></i> freeCodeCamp
+                <i class="fas fa-building"></i> Naan Mudhalvan
               </p>
               <p class="cert-desc">
-                ES6+, functional programming, algorithms and DOM manipulation.
+                Hackathon Participation certificate in frontend web
+                technologies.
               </p>
               <div class="cert-footer">
                 <span class="cert-year">2025</span
-                ><a href="#" class="cert-link"
+                ><a href="#" class="cert-link" target="_blank" rel="noopener noreferrer"
                   >View <i class="fas fa-external-link-alt"></i
                 ></a>
               </div>
             </div>
           </div>
           <div class="cert-card">
-            <div class="cert-icon dj-color"><i class="fas fa-server"></i></div>
+            <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
             <div class="cert-body">
-              <h3>Django Web Framework</h3>
-              <p class="cert-issuer"><i class="fas fa-building"></i> Udemy</p>
+              <h3>24-Hour Inter Hackathon</h3>
+              <p class="cert-issuer">
+                <i class="fas fa-university"></i> SCAD College of Engineering &amp; Technology
+              </p>
               <p class="cert-desc">
-                Full-stack apps with Django, ORM, authentication and REST APIs.
+                Hackathon Participation certificate &middot; 24-hour intensive
+                coding event.
               </p>
               <div class="cert-footer">
-                <span class="cert-year">2025</span
-                ><a href="#" class="cert-link"
+                <span class="cert-year">2026</span
+                ><a href="#" class="cert-link" target="_blank" rel="noopener noreferrer"
                   >View <i class="fas fa-external-link-alt"></i
                 ></a>
               </div>
@@ -925,48 +955,50 @@
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-card">
-              <div class="timeline-year">2023 – 2027</div>
+              <div class="timeline-year">2023 – 2027 &middot; Final Year</div>
               <div class="timeline-icon">
                 <i class="fas fa-graduation-cap"></i>
               </div>
-              <h3>Bachelor of Engineering — Computer Science</h3>
+              <h3>Bachelor of Engineering (B.E.) — Computer Science and Engineering</h3>
               <p class="timeline-org">
-                V V College of Engineering, Thoothukudi
+                V V College of Engineering &middot; Anna University
               </p>
               <p class="timeline-desc">
-                Studying data structures, algorithms, databases, and web
-                development. Actively building real-world projects alongside
-                academics.
+                Currently pursuing my final year of B.E. in Computer Science and
+                Engineering (Expected Graduation: 2027).
+                <strong>CGPA: 8.2/10</strong>.
               </p>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-card">
-              <div class="timeline-year">2021 – 2023</div>
+              <div class="timeline-year">2023</div>
               <div class="timeline-icon"><i class="fas fa-school"></i></div>
-              <h3>Higher Secondary Certificate (HSC)</h3>
-              <p class="timeline-org">Computer Science Stream</p>
+              <h3>Higher Secondary Certificate (HSC — 12th Standard)</h3>
+              <p class="timeline-org">
+                Sri Kanchi Sankara Bagavathi Vidyalaya Matric Hr. Sec. School &middot; Tamil Nadu State Board
+              </p>
               <p class="timeline-desc">
-                Completed 12th standard with Computer Science, laying a strong
-                foundation in programming logic and problem solving.
+                Completed 12th standard in 2023 under the Tamil Nadu State Board
+                with <strong>69%</strong>.
               </p>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-card">
-              <div class="timeline-year">Ongoing</div>
+              <div class="timeline-year">2021</div>
               <div class="timeline-icon">
-                <i class="fas fa-laptop-code"></i>
+                <i class="fas fa-book-open"></i>
               </div>
-              <h3>Self-Learning — Full Stack Development</h3>
+              <h3>Secondary School Leaving Certificate (SSLC — 10th Standard)</h3>
               <p class="timeline-org">
-                freeCodeCamp, Udemy &amp; Personal Projects
+                Sri Kanchi Sankara Bagavathi Vidyalaya Matric Hr. Sec. School &middot; Tamil Nadu State Board
               </p>
               <p class="timeline-desc">
-                Continuously improving through project-based learning and online
-                courses on HTML, CSS, JavaScript and frameworks.
+                Completed 10th standard in 2021 under the Tamil Nadu State Board
+                with <strong>100%</strong>.
               </p>
             </div>
           </div>
